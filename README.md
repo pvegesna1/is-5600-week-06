@@ -145,7 +145,7 @@ const defaultDataset = data.slice(0, limit);
 // Define the offset state variable and set it to 0
 const [offset, setOffset] = useState(0);
 // Define the products state variable and set it to the default dataset
-const [products, setProducts] = useState(defaultDataset);
+const [offset, setOffset] = useState(0);
 
 // Define the handlePrevious function
 const handlePrevious = () => {
